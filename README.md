@@ -478,6 +478,7 @@ _Rough terrain, underground, lake and farm_
 - [Devon Island Rover Navigation Dataset](http://asrl.utias.utoronto.ca/datasets/devon-island-rover-navigation/)
 - [Multi-Sensor Perception (Marulan) Dataset ](http://sdi.acfr.usyd.edu.au/)
 - [MADMAX Mars Dataset](https://rmc.dlr.de/morocco2018/) 
+- [SpecStream Data Catalog](https://specstream.ai/data) : 24.57M+ structured CSV datasets across 140+ families and 36 native languages covering global companies, legal subprocessors, SEC filings, and foundation grantmakers.
 
 ### Underwater
 _Underwater floor, cave_
